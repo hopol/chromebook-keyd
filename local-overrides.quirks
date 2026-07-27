@@ -1,0 +1,11 @@
+[Google Hammer]
+MatchUevType=keyboard
+MatchBus=usb
+MatchVendor=18D1
+MatchProduct=503C
+AttrKeyboardIntegration=Internal
+
+[AT Translated Set 2 keyboard]
+MatchUevType=keyboard
+MatchName=AT Translated Set 2 keyboard
+AttrKeyboardIntegration=Internal
